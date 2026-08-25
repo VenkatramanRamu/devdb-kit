@@ -1,0 +1,15 @@
+# Local secrets and generated data never get committed.
+.env
+/dumps/
+
+# Keep the data and snapshots folders, but not their contents.
+/data/*
+!/data/.gitkeep
+/snapshots/*
+!/snapshots/.gitkeep
+
+# Editor / OS noise
+.idea/
+.vscode/
+*.log
+.DS_Store
